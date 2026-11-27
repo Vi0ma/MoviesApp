@@ -1,12 +1,10 @@
-package com.example.projet_moviesapp_android;
+package com.example.moviesapp;
 
 public class MyMovieData {
     private String movieName;
     private String movieDate;
     private int movieImage;
 
-    // CORRECTION : Le constructeur est maintenant dans le bon ordre (Nom, puis Date, puis Image)
-    // Cela correspond exactement à ce que vous avez dans votre MainActivity ("Avengers", "2019"...)
     public MyMovieData(String movieName, String movieDate, int movieImage) {
         this.movieName = movieName;
         this.movieDate = movieDate;

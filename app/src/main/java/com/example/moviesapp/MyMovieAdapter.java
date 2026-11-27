@@ -1,4 +1,4 @@
-package com.example.projet_moviesapp_android;
+package com.example.moviesapp;
 
 import android.content.Context;
 import android.view.LayoutInflater;
@@ -16,7 +16,6 @@ public class MyMovieAdapter extends RecyclerView.Adapter<MyMovieAdapter.ViewHold
     MyMovieData[] myMovieData;
     Context context;
 
-    // CORRIGÉ : L'ordre est maintenant (Tableau de données, Contexte)
     public MyMovieAdapter(MyMovieData[] myMovieData, Context context) {
         this.myMovieData = myMovieData;
         this.context = context;
@@ -27,7 +26,6 @@ public class MyMovieAdapter extends RecyclerView.Adapter<MyMovieAdapter.ViewHold
     public MyMovieAdapter.ViewHolder onCreateViewHolder(@NonNull ViewGroup parent, int viewType) {
         LayoutInflater layoutInflater = LayoutInflater.from(parent.getContext());
 
-        // CORRIGÉ : Remplacement du point par une virgule après "movie_item_list"
         View view = layoutInflater.inflate(R.layout.movie_item_list, parent, false);
 
         ViewHolder viewHolder = new ViewHolder(view);
@@ -42,7 +40,6 @@ public class MyMovieAdapter extends RecyclerView.Adapter<MyMovieAdapter.ViewHold
         holder.textViewDate.setText(myMovieDataList.getMovieDate());
         holder.movieImage.setImageResource(myMovieDataList.getMovieImage());
 
-        // J'ai supprimé la ligne en double qui remettait le nom du film une 2ème fois
 
         holder.itemView.setOnClickListener(new View.OnClickListener() {
             @Override
@@ -54,7 +51,6 @@ public class MyMovieAdapter extends RecyclerView.Adapter<MyMovieAdapter.ViewHold
 
     @Override
     public int getItemCount() {
-        // CORRIGÉ : Retourne la taille du tableau au lieu de 0
         return myMovieData.length;
     }
 

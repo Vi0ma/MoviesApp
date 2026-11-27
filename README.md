@@ -1,4 +1,4 @@
-# Movies App for Android
+# MoviesApp for Android
 
 A Java Android app that displays a local movie catalog with posters, titles, and release years.
 

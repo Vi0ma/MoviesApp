@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Projet_MoviesApp_Android"
+rootProject.name = "MoviesApp"
 include(":app")

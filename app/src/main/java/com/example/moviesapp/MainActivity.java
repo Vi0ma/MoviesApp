@@ -1,4 +1,4 @@
-package com.example.projet_moviesapp_android;
+package com.example.moviesapp;
 
 import android.os.Bundle;
 import androidx.activity.EdgeToEdge;
